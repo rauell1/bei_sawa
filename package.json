@@ -9,19 +9,19 @@
     "db:migrate": "node --env-file-if-exists=.env.local --env-file-if-exists=.env --import tsx neon/migrate.ts"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.1148.0",
+    "@aws-sdk/client-s3": "^3.1190.0",
     "@modelcontextprotocol/server-filesystem": "2025.8.21",
-    "@neon/config": "^1.8.6",
-    "@neon/env": "^1.5.3",
+    "@neon/config": "^1.14.22",
+    "@neon/env": "^2.1.25",
     "@neon/functions": "^0.11.0",
-    "jose": "^6.2.12",
+    "jose": "^6.3.1",
     "pg": "^8.23.1"
   },
   "devDependencies": {
-    "@electric-sql/pglite": "^0.5.8",
-    "@types/node": "^26.6.4",
+    "@electric-sql/pglite": "^0.6.3",
+    "@types/node": "^26.6.12",
     "@types/pg": "^8.23.1",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2"
   }
 }
